@@ -1,0 +1,11 @@
+{
+  "name": "tg-bodega-cat",
+  "version": "1.0.0",
+  "description": "An interactive ASCII bodega cat living inside a single Telegram channel message, powered by Cloudflare Workers.",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "license": "MIT"
+}
